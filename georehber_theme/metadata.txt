@@ -1,0 +1,19 @@
+[general]
+name=GeoRehber Theme
+qgisMinimumVersion=3.34
+qgisMaximumVersion=4.99
+description=Seven light and dark interface themes for QGIS, installed into the QGIS theme system.
+about=Adds seven interface themes to QGIS: GeoRehber Light and Dark in the GeoRehber colours, plus Normal, Dark, Cherry Blossom, Beige and Black Premium. The themes are installed into the standard QGIS theme system, so they also appear in Settings > Options > General > UI Theme. Colours are checked for WCAG AA text contrast. Only colours are changed: the map canvas, icons and the widgets of other plugins keep their own look. "Off" returns to the theme used before and removes the installed theme files. No extra Python packages are needed.
+    QGIS'e yedi arayüz teması ekler: GeoRehber renklerinde Açık ve Koyu, ayrıca Normal, Koyu, Kiraz Çiçeği, Bej ve Siyah Premium. Temalar QGIS'in kendi tema sistemine kurulur, bu yüzden Ayarlar > Seçenekler > Genel > Arayüz Teması listesinde de görünür. Renkler WCAG AA metin kontrastına göre denetlenmiştir. Yalnızca renkler değişir; harita tuvali, simgeler ve diğer eklentilerin pencereleri kendi görünümünü korur. "Kapalı" seçeneği önceki temaya döner ve kurulan tema dosyalarını kaldırır.
+version=2.0.0
+author=Mehmet Ali Yanmaz (GeoRehber)
+email=georehber01@gmail.com
+homepage=https://georehber.com/qgis-eklentileri.html
+repository=https://github.com/georehber/qgis-theme
+tracker=https://github.com/georehber/qgis-theme/issues
+tags=theme, ui, dark, light, interface, style, colors, accessibility
+category=Plugins
+icon=resources/icons/icon.svg
+experimental=False
+deprecated=False
+changelog=2.0.0 - Complete rewrite: seven light and dark themes installed into the QGIS theme system, WCAG AA contrast, "Off" restores the previous theme, QGIS 4 support.
